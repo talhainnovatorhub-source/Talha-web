@@ -1,0 +1,88 @@
+        * {
+            margin: 0px;
+            padding: 0px;
+            box-sizing: border-box;
+        }
+
+        /* #daba {
+            height: 100px;
+            width: 100px;
+            margin: 50px;
+            padding: 20px;
+            background-color: burlywood;
+            border: 3px solid blue;
+            animation: box1 3s ease .5s infinite normal;
+        }
+
+        @keyframes box1 {
+            form {
+                height: 100px;
+                width: 100px;
+                margin: 50px;
+                padding: 20px;
+                background-color: burlywood;
+                border: 3px solid blue;
+            }
+
+            to {
+                height: 200px;
+                width: 150px;
+                margin: 50px;
+                padding: 20px;
+                padding-top: 75px;
+                background-color: burlywood;
+                border: 5px solid rgb(11, 11, 219);
+                text-align: center;
+            }
+        }
+
+        .box {
+            height: 100px;
+            width: 100px;
+            margin: 50px;
+            background-color: cornsilk;
+            border: 2px solid red;
+            color: aqua;
+            text-decoration: double;
+            transition: all 2s ease .5s;
+            /* animation: box2 3s ease .5s infinite normal; */
+
+        /* }
+
+        .box:hover {
+            transform: translate(100px);
+        }
+
+        @keyframes box2 {
+            from {
+                height: 100px;
+                width: 100px;
+                background-color: cornsilk;
+                border: 2px solid red;
+                color: aqua;
+                text-decoration: double;
+            }
+
+            to {
+                height: 100px;
+                width: 150px;
+                background-color: cornsilk;
+                border: 5px solid blue;
+                color: red;
+                text-decoration: dashed;
+            }
+
+        } */ */
+
+        .box2 {
+            height: 100px;
+            width: 300px;
+            margin: 50px;
+            background-color: burlywood;
+            animation: FontAnimation 3s ease-in 0s 3 alternate;
+        }
+
+        @keyframes FontAnimation {
+            from {font-size: 20px;}
+            to {font-size: 40px;}
+        }

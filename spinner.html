@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>spinner</title>
+    <style>
+        * {
+            margin: 0px;
+            padding: 0px;
+            box-sizing: border-box;
+        }
+
+        .circle {
+            margin: 100px;
+            height: 100px;
+            width: 100px;
+            border: 5px solid black;
+            border-bottom: 5px solid orchid;
+            border-radius: 50px;
+            animation: loader 3s ease-in-out 0s infinite normal;
+        }
+
+        @keyframes loader {
+            0% {
+                width: 150px;
+                height: 150px;
+                border: 5px solid black;
+                border-bottom: 5px solid orchid;
+                border-radius: 50%;
+                transform: rotate(0deg);
+            }
+
+            100% {
+                width: 150px;
+                height: 150px;
+                border: 5px solid black;
+                border-bottom: 5px solid rgb(44, 211, 25);
+                border-radius: 50%;
+                transform: rotate(360deg);
+            }
+        }
+
+        .loader {}
+    </style>
+</head>
+
+<body>
+    <div class="circle">
+
+    </div>
+    <div class="loader"></div>
+</body>
+
+</html>

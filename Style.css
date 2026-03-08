@@ -1,0 +1,107 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+.box1 {
+    height: 320px;
+    width: 400px;
+    margin-top: 5px;
+    margin-left: 5px;
+    padding: 10px;
+    padding-left: 10px;
+    background-color: antiquewhite;
+    border: 2px solid black;
+    border-radius: 3px;
+    font-family: sans-serif;
+    font-size: large;
+    font-weight: bolder;
+    text-align: center;
+    text-decoration: solid;
+    transition: all 2s ease 1s;
+}
+.box1:hover {
+    background-color: blanchedalmond;
+    box-shadow: 8px 8px 10px rgb(105, 82, 52);
+}
+
+.box1 img {
+    height: 100px;
+    width: 100px;
+
+}
+
+.box1 button {
+    margin-top: 5px;
+    padding-top: 2px;
+    padding-left: 10px;
+    padding-right: 10px;
+    padding-bottom: 2px;
+    background-color: red;
+    color: black;
+    border: 2px solid black;
+    border-radius: 5px;
+    font-family: sans-serif;
+}
+
+
+
+.box2 {
+    height: 320px;
+    width: 400px;
+    margin-top: 5px;
+    margin-left: 5px;
+    padding: 10px;
+    padding-left: 10px;
+    margin-bottom: 5px;
+    background-color: rgb(197, 175, 147);
+    border: 2px solid black;
+    border-radius: 3px;
+    font-family: sans-serif;
+    font-size: large;
+    font-weight: bolder;
+    text-align: center;
+    text-decoration: solid;
+    transition: all 2s ease 2s;
+
+}
+.box2 img{
+    height: 100px;
+    width: 100px;
+}
+.box2 button{
+     margin-top: 5px;
+    padding-top: 2px;
+    padding-left: 10px;
+    padding-right: 10px;
+    padding-bottom: 2px;
+    background-color: red;
+    color: black;
+    border: 2px solid black;
+    border-radius: 5px;
+    font-family: sans-serif;
+}
+
+.box2:active {
+    background-color: beige;
+}
+.box2:hover{
+    box-shadow: -7px 7px 10px burlywood;
+}
+.parent{
+    height: 360px;
+    width: 900px;
+    margin-top: 50px;
+    margin-bottom: 5px;
+    margin-left: 20px;
+    padding-top: 10px;
+    padding-right: 10px;
+    padding-left: 10px;
+    border: 5px solid black;
+    border-radius: 5px;
+    background-color: cadetblue;
+    display: flex;
+    justify-content:space-evenly;
+
+}
